@@ -1,0 +1,3 @@
+[[https://github.com/ignaciogatti/CrossDomRecSys/blob/master/images/Approach.jpg]]
+This approach define a common space where movies and books can be compared. To do this, on one hand we use a _Word Embedding_ technique to represent documents like reviews, synopsis and summaries of the items.
+On the other hand, we define a _artist influence graph_ that relate artist. This graph was created extracting information from _Dbpedia Ontology_. For this task we take advantage of sparQL to explote the ontology's semantic relationship.
