@@ -1,3 +1,2 @@
-!![](images/images-description.jpg)[Cross-domain RecSys](images/images-description.jpg)
-
-The idea of this project is to implement a Cross-domain recommender System
+[[https://github.com/ignaciogatti/CrossDomRecSys/blob/master/images/images-description.jpg]]
+The idea of this project is to implement a Cross-domain recommender System. Basically, if you known the user's behaviour in a source Domain (movies), the objective would be to apply this knowledge in a novel domain (books). 
